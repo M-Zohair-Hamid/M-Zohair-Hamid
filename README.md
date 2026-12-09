@@ -5,4 +5,4 @@
 ## Connect
 
 - LinkedIn: [muhammad-zohair-hamid-16bb12377](https://www.linkedin.com/in/muhammad-zohair-hamid-16bb12377/)
-- Email: mzhaq96@gmail.com
+- Email: mzhaq33@gmail.com
