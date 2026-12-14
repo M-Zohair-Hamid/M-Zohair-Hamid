@@ -1,5 +1,6 @@
 # M Zohair Hamid
 
+idk man...
 *Computer Science Student | Exploring Intelligent Systems & Technology | Cybersecurity, Cloud and Networking Enthusiast | Learning....*
 
 ## Connect
